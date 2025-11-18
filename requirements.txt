@@ -1,0 +1,6 @@
+streamlit
+neo4j
+pandas
+pypdf
+openai
+python-dotenv
